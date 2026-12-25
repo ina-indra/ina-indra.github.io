@@ -82,7 +82,7 @@ buildItemGallery('projects-window',[
 ]);
 const campusLayout=document.querySelector('#campus-window .campus-layout'),snapshots=document.querySelector('#campus-window .campus-snapshots'),balc=document.querySelector('#campus-window .balc-note'),upcoming=document.querySelector('#campus-window .campus-next'),other=[...document.querySelectorAll('#campus-window .impact-grid>article')];
 buildItemGallery('campus-window',[
-{title:'SUAAB · Events Chair',description:'Movie nights, Carn-Evil, LAN of the Comets, and events with 700+ attendees.',image:'assets/suaab-team.jpg',nodes:[campusLayout,lanStory,homeFest(),crewStory,snapshots]},
+{title:'SUAAB · Events Chair',description:'Campus-wide events for 600–700 attendees, including LAN of the Comets, HomeFest and Lantern Nights.',image:'assets/suaab-team.jpg',nodes:[campusLayout,lanStory,homeFest(),crewStory,snapshots]},
 {title:'BALC · Connections Team',description:'Peer-to-peer mentorship, welcome mixers, and hackathons.',image:'assets/stories/60301.webp',nodes:[balc,podStory]},
 {title:'Coming next semester',description:'Getting ready to help host a culture festival and a music festival.',note:'more to look forward to',nodes:[upcoming]},
 {title:'EBIT Associates',description:'Finding practical ways to make the everyday work easier.',note:'small fixes, useful changes',nodes:[other[0]]},
